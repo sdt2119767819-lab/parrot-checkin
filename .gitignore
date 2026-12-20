@@ -1,0 +1,33 @@
+# Gradle / 构建产物
+.gradle/
+.kotlin/
+/build/
+app/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本机配置与 IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# 安装包、日志、临时文件
+*.apk
+*.aab
+*.log
+*.hprof
+tmp/
+
+# 签名密钥与敏感配置
+*.jks
+*.keystore
+keystore.properties
+
+# 系统与临时杂项
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp

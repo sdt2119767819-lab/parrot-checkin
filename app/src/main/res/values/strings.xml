@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">鹦鹉打卡</string>
+    <string name="widget_description">查看今日打卡进度和待打卡任务，点圆圈可直接打卡</string>
+    <string name="shortcut_new_task_short">新建任务</string>
+    <string name="shortcut_new_task_long">新建打卡任务</string>
+    <string name="widget_title">今日打卡</string>
+    <string name="widget_progress_placeholder">—</string>
+    <string name="widget_check_symbol">○</string>
+    <string name="widget_loading">正在读取…</string>
+    <string name="countdown_widget_label">倒数日（2×2）</string>
+    <string name="countdown_widget_description">倒数日（2×2）：显示最近一个倒数日的还有 / 已过天数</string>
+    <string name="habit_month_widget_label">习惯月度格子（2×2）</string>
+    <string name="habit_month_widget_description">习惯月度格子（2×2）：用月度格子矩阵展示单个任务的打卡与请假记录</string>
+    <string name="widget_habit_grid_desc">习惯月度格子</string>
+    <string name="widget_habit_empty">还没有活跃任务\n点这里打开 App</string>
+    <string name="countdown_widget_unit">天</string>
+    <string name="countdown_widget_today">就是今天</string>
+    <string name="countdown_widget_empty">还没有倒数日\n点这里打开 App</string>
+</resources>

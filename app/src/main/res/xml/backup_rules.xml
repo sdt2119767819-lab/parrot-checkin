@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content xmlns:tools="http://schemas.android.com/tools">
+    <!-- Room 数据库（任务 + 打卡记录 + 倒数日） -->
+    <include domain="database" path="." />
+    <!-- 设置项（DataStore）与番茄钟偏好 -->
+    <include domain="file" path="datastore/" />
+    <include domain="sharedpref" path="pomodoro_prefs.xml" />
+    <!-- 自定义快捷方式 -->
+    <include domain="sharedpref" path="daka_quick_templates.xml" />
+    <!-- 桌面小组件绑定（倒数日 / 月度格子 widget -> 目标 id） -->
+    <include domain="sharedpref" path="daka_widget_bindings.xml" />
+    <!-- 旧版 SharedPreferences 数据，用于升级迁移 -->
+    <include domain="sharedpref" path="checkin_data.xml" />
+    <!-- v0.9.7：设备相关的实时跳秒镜像只属于本机，显式排除，不进入云备份 / 迁移。
+         当前规则已用白名单 include 限定可备份项，该项本就不在白名单内；此处显式 exclude 防止后续放宽 include 时被带出。 -->
+    <exclude domain="sharedpref" path="pomodoro_notify_prefs.xml" tools:ignore="FullBackupContent" />
+</full-backup-content>

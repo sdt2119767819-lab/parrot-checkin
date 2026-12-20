@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules xmlns:tools="http://schemas.android.com/tools">
+    <cloud-backup>
+        <include domain="database" path="." />
+        <include domain="file" path="datastore/" />
+        <include domain="sharedpref" path="pomodoro_prefs.xml" />
+        <include domain="sharedpref" path="checkin_data.xml" />
+        <include domain="sharedpref" path="daka_quick_templates.xml" />
+        <include domain="sharedpref" path="daka_widget_bindings.xml" />
+        <!-- v0.9.7：设备相关的实时跳秒镜像不在白名单内，显式排除以防后续放宽 include -->
+        <exclude domain="sharedpref" path="pomodoro_notify_prefs.xml" tools:ignore="FullBackupContent" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="." />
+        <include domain="file" path="datastore/" />
+        <include domain="sharedpref" path="pomodoro_prefs.xml" />
+        <include domain="sharedpref" path="checkin_data.xml" />
+        <include domain="sharedpref" path="daka_quick_templates.xml" />
+        <include domain="sharedpref" path="daka_widget_bindings.xml" />
+        <!-- v0.9.7：设备相关的实时跳秒镜像不在白名单内，显式排除以防后续放宽 include -->
+        <exclude domain="sharedpref" path="pomodoro_notify_prefs.xml" tools:ignore="FullBackupContent" />
+    </device-transfer>
+</data-extraction-rules>
